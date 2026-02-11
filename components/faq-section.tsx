@@ -7,34 +7,34 @@ import {
 
 const faqs = [
   {
-    question: "Quais tipos de materiais voces usinam?",
+    question: "Quais tipos de materiais vocês usinam?",
     answer:
-      "Trabalhamos com uma ampla variedade de materiais, incluindo aco carbono, aco inoxidavel, aluminio, latao, bronze, cobre, nylon, poliacetal e outros plasticos de engenharia. Consulte-nos para materiais especificos.",
+      "Trabalhamos com uma ampla variedade de materiais, incluindo aço carbono, aço inoxidável, alumínio, latão, bronze, cobre, nylon, poliacetal e outros plásticos de engenharia. Consulte-nos para materiais específicos.",
   },
   {
-    question: "Qual o prazo medio de entrega?",
+    question: "Qual o prazo médio de entrega?",
     answer:
-      "O prazo depende da complexidade e quantidade de pecas. Pecas simples podem ser entregues em 2-3 dias uteis. Projetos mais complexos geralmente levam de 5 a 10 dias uteis. Trabalhamos tambem com regime de urgencia.",
+      "O prazo depende da complexidade e quantidade de peças. Peças simples podem ser entregues em 2-3 dias úteis. Projetos mais complexos geralmente levam de 5 a 10 dias úteis. Trabalhamos também com regime de urgência.",
   },
   {
-    question: "Voces trabalham com pecas unitarias?",
+    question: "Vocês trabalham com peças unitárias?",
     answer:
-      "Sim! Atendemos desde pecas unitarias e prototipos ate producao em serie. Cada projeto recebe a mesma atencao e qualidade, independentemente da quantidade.",
+      "Sim! Atendemos desde peças unitárias e protótipos até produção em série. Cada projeto recebe a mesma atenção e qualidade, independentemente da quantidade.",
   },
   {
-    question: "Como solicitar um orcamento?",
+    question: "Como solicitar um orçamento?",
     answer:
-      "Voce pode nos enviar o desenho tecnico ou amostra da peca pelo WhatsApp (44 99932-4635) ou trazer diretamente em nosso endereco em Maringa. Respondemos orcamentos em ate 24 horas.",
+      "Você pode nos enviar o desenho técnico ou amostra da peça pelo WhatsApp (44 99932-4635) ou trazer diretamente em nosso endereço em Maringá. Respondemos orçamentos em até 24 horas.",
   },
   {
-    question: "Qual a precisao das pecas?",
+    question: "Qual a precisão das peças?",
     answer:
-      "Nossos equipamentos CNC alcancam tolerancias de ate 0,01mm. Na tornearia convencional, trabalhamos com tolerancias de ate 0,05mm. A precisao final depende das especificacoes do projeto.",
+      "Nossos equipamentos CNC alcançam tolerâncias de até 0,01mm. Na tornearia convencional, trabalhamos com tolerâncias de até 0,05mm. A precisão final depende das especificações do projeto.",
   },
   {
-    question: "Voces emitem nota fiscal?",
+    question: "Vocês emitem nota fiscal?",
     answer:
-      "Sim, emitimos nota fiscal para todos os servicos prestados, tanto para pessoa fisica quanto juridica.",
+      "Sim, emitimos nota fiscal para todos os serviços prestados, tanto para pessoa física quanto jurídica.",
   },
 ]
 
@@ -44,13 +44,13 @@ export function FAQSection() {
       <div className="mx-auto max-w-3xl px-4 lg:px-8">
         <div className="text-center">
           <span className="text-sm font-semibold uppercase tracking-widest text-primary">
-            Duvidas Frequentes
+            Dúvidas Frequentes
           </span>
           <h2 className="mt-3 font-display text-3xl font-bold text-foreground md:text-4xl">
             <span className="text-balance">Perguntas frequentes</span>
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-muted-foreground">
-            Tire suas duvidas sobre nossos servicos de usinagem.
+            Tire suas dúvidas sobre nossos serviços de usinagem.
           </p>
         </div>
 

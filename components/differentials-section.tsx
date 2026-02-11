@@ -7,28 +7,28 @@ const differentials = [
     number: "01",
     title: "Controle de Qualidade Rigoroso",
     description:
-      "Inspecao dimensional em cada etapa do processo com instrumentos de medicao calibrados. Garantimos que cada peca atenda as especificacoes do projeto.",
+      "Inspeção dimensional em cada etapa do processo com instrumentos de medição calibrados. Garantimos que cada peça atenda as especificações do projeto.",
   },
   {
     icon: Zap,
     number: "02",
     title: "Agilidade na Entrega",
     description:
-      "Estrutura otimizada para atender demandas urgentes sem comprometer a qualidade. Entregas rapidas para manter sua linha de producao ativa.",
+      "Estrutura otimizada para atender demandas urgentes sem comprometer a qualidade. Entregas rápidas para manter sua linha de produção ativa.",
   },
   {
     icon: Users,
     number: "03",
     title: "Equipe Especializada",
     description:
-      "Profissionais com anos de experiencia em usinagem de precisao, capacitados para interpretar desenhos tecnicos e oferecer solucoes inteligentes.",
+      "Profissionais com anos de experiência em usinagem de precisão, capacitados para interpretar desenhos técnicos e oferecer soluções inteligentes.",
   },
   {
     icon: TrendingUp,
     number: "04",
     title: "Tecnologia de Ponta",
     description:
-      "Parque de maquinas moderno com tornos CNC, fresas e equipamentos de medicao de ultima geracao para resultados consistentes e precisos.",
+      "Parque de máquinas moderno com tornos CNC, fresas e equipamentos de medição de última geração para resultados consistentes e precisos.",
   },
 ]
 
@@ -54,11 +54,11 @@ export function DifferentialsSection() {
           <span className="text-sm font-semibold uppercase tracking-widest text-primary">
             Por Que Nos Escolher
           </span>
-          <h2 className="mt-3 font-display text-3xl font-bold text-foreground md:text-4xl">
-            <span className="text-balance">
-              Diferenciais que fazem a diferenca
-            </span>
-          </h2>
+            <h2 className="mt-3 font-display text-3xl font-bold text-foreground md:text-4xl">
+              <span className="text-balance">
+                Diferenciais que fazem a diferença
+              </span>
+            </h2>
         </div>
 
         <div className="mt-16 grid gap-8 md:grid-cols-2">

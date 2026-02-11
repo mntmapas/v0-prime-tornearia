@@ -21,7 +21,7 @@ export function HeroSection() {
             <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-4 py-2">
               <span className="h-2 w-2 rounded-full bg-primary" />
               <span className="text-sm font-medium text-primary">
-                Usinagem de Precisao em Maringa - PR
+                Usinagem de Precisão em Maringá - PR
               </span>
             </div>
 
@@ -34,7 +34,7 @@ export function HeroSection() {
 
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-primary-foreground/70 md:text-xl">
               Tornearia, fresagem e usinagem CNC com qualidade superior,
-              pontualidade na entrega e precos competitivos para sua industria.
+              pontualidade na entrega e preços competitivos para sua indústria.
             </p>
 
             <div className="mt-10 flex flex-col gap-4 sm:flex-row">
@@ -67,7 +67,7 @@ export function HeroSection() {
                   15+
                 </span>
                 <p className="text-sm text-primary-foreground/60">
-                  Anos de experiencia
+                  Anos de experiência
                 </p>
               </div>
               <div className="h-10 w-px bg-primary-foreground/10" />
