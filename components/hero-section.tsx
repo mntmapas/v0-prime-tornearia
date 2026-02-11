@@ -27,8 +27,8 @@ export function HeroSection() {
 
             <h1 className="font-display text-4xl font-bold leading-tight tracking-tight text-primary-foreground md:text-6xl lg:text-7xl">
               <span className="text-balance">
-                Precisao que transforma{" "}
-                <span className="text-primary">metal em solucao</span>
+                Precisão que transforma{" "}
+                <span className="text-primary">metal em solução</span>
               </span>
             </h1>
 
@@ -57,7 +57,7 @@ export function HeroSection() {
                   variant="outline"
                   className="gap-2 border-primary-foreground/20 text-primary-foreground hover:bg-primary-foreground/10 bg-transparent"
                 >
-                  Conheca Nossos Servicos
+                  <span><strong>44 99932-4635</strong></span>
                   <ArrowRight className="h-5 w-5" />
                 </Button>
               </a>
