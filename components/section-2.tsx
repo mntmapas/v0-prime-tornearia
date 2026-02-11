@@ -52,7 +52,7 @@ export function Section2() {
         {/* Left: Heading + copy */}
         <div className="flex flex-col justify-between min-h-full">
           <div>
-            <span className="text-sm font-normal text-muted-foreground">
+            <span className="inline-block px-3 py-1.5 bg-primary text-primary-foreground rounded-full text-sm font-semibold">
               ✨ MODELO DEMONSTRATIVO
             </span>
             <h2 className="text-[44px] sm:text-6xl lg:text-7xl leading-[0.9] text-foreground mt-2 tracking-tight font-display">
@@ -176,16 +176,6 @@ export function Section2() {
                   })()}
                 </span>
               </div>
-              <div className="absolute top-3 right-3">
-                <span className="px-2 py-1 rounded-md bg-background/60 backdrop-blur text-[11px] text-foreground font-normal border border-border">
-                  {projects[0].category}
-                </span>
-              </div>
-              <div className="absolute bottom-3 left-3 right-3">
-                <p className="text-white text-lg font-medium tracking-tight leading-tight drop-shadow-lg">
-                  {projects[0].title}
-                </p>
-              </div>
             </article>
 
             {/* Project 3 */}
@@ -204,16 +194,6 @@ export function Section2() {
                     return <Icon className="h-3.5 w-3.5" strokeWidth={1.5} />
                   })()}
                 </span>
-              </div>
-              <div className="absolute top-3 right-3">
-                <span className="px-2 py-1 rounded-md bg-background/60 backdrop-blur text-[11px] text-foreground font-normal border border-border">
-                  {projects[2].category}
-                </span>
-              </div>
-              <div className="absolute bottom-3 left-3 right-3">
-                <p className="text-white text-lg font-medium tracking-tight leading-tight drop-shadow-lg">
-                  {projects[2].title}
-                </p>
               </div>
             </article>
           </div>
@@ -237,16 +217,6 @@ export function Section2() {
                   })()}
                 </span>
               </div>
-              <div className="absolute top-3 right-3">
-                <span className="px-2 py-1 rounded-md bg-background/60 backdrop-blur text-[11px] text-foreground font-normal border border-border">
-                  {projects[1].category}
-                </span>
-              </div>
-              <div className="absolute bottom-3 left-3 right-3">
-                <p className="text-white text-lg font-medium tracking-tight leading-tight drop-shadow-lg">
-                  {projects[1].title}
-                </p>
-              </div>
             </article>
 
             {/* Project 4 */}
@@ -265,16 +235,6 @@ export function Section2() {
                     return <Icon className="h-3.5 w-3.5" strokeWidth={1.5} />
                   })()}
                 </span>
-              </div>
-              <div className="absolute top-3 right-3">
-                <span className="px-2 py-1 rounded-md bg-background/60 backdrop-blur text-[11px] text-foreground font-normal border border-border">
-                  {projects[3].category}
-                </span>
-              </div>
-              <div className="absolute bottom-3 left-3 right-3">
-                <p className="text-white text-lg font-medium tracking-tight leading-tight drop-shadow-lg">
-                  {projects[3].title}
-                </p>
               </div>
             </article>
           </div>
