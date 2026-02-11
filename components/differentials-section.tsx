@@ -34,18 +34,20 @@ const differentials = [
 
 export function DifferentialsSection() {
   return (
-    <section id="diferenciais" className="relative bg-background py-24 overflow-hidden">
-      {/* Background Image */}
-      <Image
-        src="/images/bg-differentials.jpg"
-        alt="Industrial workshop background"
-        fill
-        sizes="100vw"
-        className="absolute inset-0 object-cover -z-10"
-        quality={75}
-      />
-      {/* Overlay */}
-      <div className="absolute inset-0 bg-background/85 -z-10" />
+    <section id="diferenciais" className="relative py-24 overflow-hidden">
+      {/* Background Image Container */}
+      <div className="absolute inset-0 -z-10">
+        <Image
+          src="/images/bg-differentials.jpg"
+          alt="Industrial workshop background"
+          fill
+          sizes="100vw"
+          className="object-cover"
+          quality={75}
+        />
+        {/* Overlay */}
+        <div className="absolute inset-0 bg-background/85" />
+      </div>
       
       <div className="mx-auto max-w-7xl px-4 lg:px-8 relative z-0">
         <div className="text-center">
