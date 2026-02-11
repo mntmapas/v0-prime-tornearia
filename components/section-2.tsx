@@ -238,6 +238,25 @@ export function Section2() {
               </div>
             </article>
           </div>
+
+          {/* CTA Section Below Images */}
+          <div className="col-span-2 mt-6 text-center">
+            <h3 className="text-2xl font-bold text-foreground mb-2">
+              Pronto para transformar seu negócio?
+            </h3>
+            <p className="text-muted-foreground mb-6">
+              Converse com nosso time e descubra como um site profissional pode aumentar suas vendas.
+            </p>
+            <a
+              href="https://wa.me/5544999324635?text=Quero%20um%20site%20assim!"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-primary hover:bg-primary/90 text-primary-foreground font-semibold transition"
+            >
+              <MessageCircle className="w-5 h-5" />
+              Quero um site assim!
+            </a>
+          </div>
         </div>
       </div>
     </section>
