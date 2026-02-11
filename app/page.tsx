@@ -1,5 +1,6 @@
 import { Header } from "@/components/header"
 import { HeroSection } from "@/components/hero-section"
+import { Section2 } from "@/components/section-2"
 import { ModelSection } from "@/components/model-section"
 import { AboutSection } from "@/components/about-section"
 import { ServicesSection } from "@/components/services-section"
@@ -16,6 +17,7 @@ export default function Page() {
       <Header />
       <main>
         <HeroSection />
+        <Section2 />
         <ModelSection />
         <AboutSection />
         <ServicesSection />
