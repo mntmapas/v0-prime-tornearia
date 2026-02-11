@@ -111,7 +111,10 @@ export function Section2() {
               />
               <div className="absolute top-3 left-3">
                 <span className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-background/90 text-foreground border border-border">
-                  <projects[0].icon className="h-3.5 w-3.5" strokeWidth={1.5} />
+                  {(() => {
+                    const Icon = projects[0].icon
+                    return <Icon className="h-3.5 w-3.5" strokeWidth={1.5} />
+                  })()}
                 </span>
               </div>
               <div className="absolute top-3 right-3">
@@ -137,7 +140,10 @@ export function Section2() {
               />
               <div className="absolute top-3 left-3">
                 <span className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-background/90 text-foreground border border-border">
-                  <projects[2].icon className="h-3.5 w-3.5" strokeWidth={1.5} />
+                  {(() => {
+                    const Icon = projects[2].icon
+                    return <Icon className="h-3.5 w-3.5" strokeWidth={1.5} />
+                  })()}
                 </span>
               </div>
               <div className="absolute top-3 right-3">
@@ -166,7 +172,10 @@ export function Section2() {
               />
               <div className="absolute top-3 left-3">
                 <span className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-background/90 text-foreground border border-border">
-                  <projects[1].icon className="h-3.5 w-3.5" strokeWidth={1.5} />
+                  {(() => {
+                    const Icon = projects[1].icon
+                    return <Icon className="h-3.5 w-3.5" strokeWidth={1.5} />
+                  })()}
                 </span>
               </div>
               <div className="absolute top-3 right-3">
@@ -192,7 +201,10 @@ export function Section2() {
               />
               <div className="absolute top-3 left-3">
                 <span className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-background/90 text-foreground border border-border">
-                  <projects[3].icon className="h-3.5 w-3.5" strokeWidth={1.5} />
+                  {(() => {
+                    const Icon = projects[3].icon
+                    return <Icon className="h-3.5 w-3.5" strokeWidth={1.5} />
+                  })()}
                 </span>
               </div>
               <div className="absolute top-3 right-3">
