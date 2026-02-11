@@ -38,31 +38,26 @@ export function ModelSection() {
   ]
 
   return (
-    <section className="py-12 md:py-16 bg-secondary/30">
+    <section className="py-6 md:py-8 bg-secondary/30">
       <div className="container mx-auto px-4">
-        <div className="text-center mb-8 md:mb-12">
+        <div className="text-center mb-4 md:mb-6">
           <Badge
             variant="secondary"
-            className="mb-4 bg-primary text-primary-foreground hover:bg-primary/90 px-4 py-1.5 text-xs font-semibold"
+            className="mb-2 bg-primary text-primary-foreground hover:bg-primary/90 px-3 py-1 text-xs font-semibold"
           >
             ✨ MODELO DEMONSTRATIVO
           </Badge>
-          <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold font-display mb-4 text-balance">
-            Este é um <span className="text-primary">Modelo de Site</span>
-            <br />
-            para Tornearias
+          <h2 className="text-xl md:text-2xl lg:text-3xl font-bold font-display mb-2 text-balance">
+            Este é um <span className="text-primary">Modelo de Site</span> para Tornearias
           </h2>
-          <p className="text-base md:text-lg text-muted-foreground max-w-2xl mx-auto text-pretty">
-            Você está visualizando um template profissional criado especialmente
-            para empresas de usinagem e tornearia. Este modelo pode ser
-            totalmente personalizado com a sua marca, cores, informações e
-            serviços.
+          <p className="text-sm md:text-base text-muted-foreground max-w-xl mx-auto text-pretty">
+            Template profissional para empresas de usinagem e tornearia. Totalmente personalizável com sua marca e serviços.
           </p>
         </div>
 
-        <div className="grid lg:grid-cols-2 gap-6 lg:gap-8 items-center">
-          <div className="grid grid-cols-2 gap-3">
-            <div className="relative h-40 md:h-48 rounded-lg overflow-hidden">
+        <div className="grid lg:grid-cols-2 gap-4 lg:gap-6 items-center">
+          <div className="grid grid-cols-2 gap-2">
+            <div className="relative h-24 md:h-32 rounded-md overflow-hidden">
               <Image
                 src="/images/model-1.jpg"
                 alt="Profissional operando torno CNC"
@@ -71,7 +66,7 @@ export function ModelSection() {
                 className="object-cover"
               />
             </div>
-            <div className="relative h-40 md:h-48 rounded-lg overflow-hidden">
+            <div className="relative h-24 md:h-32 rounded-md overflow-hidden">
               <Image
                 src="/images/model-2.jpg"
                 alt="Inspeção de peça usinada com paquímetro"
@@ -80,7 +75,7 @@ export function ModelSection() {
                 className="object-cover"
               />
             </div>
-            <div className="col-span-2 relative h-40 md:h-48 rounded-lg overflow-hidden">
+            <div className="col-span-2 relative h-24 md:h-32 rounded-md overflow-hidden">
               <Image
                 src="/images/model-3.jpg"
                 alt="Processo de tornearia industrial"
@@ -89,13 +84,13 @@ export function ModelSection() {
                 className="object-cover"
               />
             </div>
-            <div className="col-span-2 bg-emerald-600 rounded-lg p-6 md:p-8 text-center text-white">
-              <div className="text-4xl md:text-5xl font-bold mb-2">100%</div>
-              <div className="text-lg md:text-xl font-semibold mb-4">
+            <div className="col-span-2 bg-emerald-600 rounded-md p-4 md:p-6 text-center text-white">
+              <div className="text-3xl md:text-4xl font-bold mb-1">100%</div>
+              <div className="text-base md:text-lg font-semibold mb-3">
                 Personalizável
               </div>
               <Button
-                size="default"
+                size="sm"
                 className="bg-primary hover:bg-primary/90 text-white font-semibold"
                 asChild
               >
@@ -105,24 +100,24 @@ export function ModelSection() {
           </div>
 
           <div>
-            <h3 className="text-xl md:text-2xl font-bold font-display mb-6">
+            <h3 className="text-lg md:text-xl font-bold font-display mb-4">
               O que você recebe neste modelo:
             </h3>
-            <div className="space-y-4">
+            <div className="space-y-2.5">
               {benefits.map((benefit, index) => {
                 const Icon = benefit.icon
                 return (
-                  <div key={index} className="flex gap-3">
+                  <div key={index} className="flex gap-2.5">
                     <div className="flex-shrink-0">
-                      <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center">
-                        <Icon className="w-5 h-5 text-primary" />
+                      <div className="w-8 h-8 rounded-md bg-primary/10 flex items-center justify-center">
+                        <Icon className="w-4 h-4 text-primary" />
                       </div>
                     </div>
                     <div>
-                      <h4 className="font-semibold text-base mb-0.5">
+                      <h4 className="font-semibold text-sm mb-0">
                         {benefit.title}
                       </h4>
-                      <p className="text-sm text-muted-foreground">
+                      <p className="text-xs text-muted-foreground">
                         {benefit.description}
                       </p>
                     </div>
