@@ -51,16 +51,14 @@ export function HeroSection() {
                   Fale Conosco pelo WhatsApp
                 </Button>
               </a>
-              <a href="#servicos">
-                <Button
-                  size="lg"
-                  variant="outline"
-                  className="gap-2 border-primary-foreground/20 text-primary-foreground hover:bg-primary-foreground/10 bg-transparent"
-                >
-                  <span><strong>44 99932-4635</strong></span>
-                  <ArrowRight className="h-5 w-5" />
-                </Button>
-              </a>
+              <Button
+                size="lg"
+                variant="outline"
+                className="gap-2 border-primary-foreground/20 text-primary-foreground hover:bg-primary-foreground/10 bg-transparent"
+              >
+                <span><strong>44 99932-4635</strong></span>
+                <ArrowRight className="h-5 w-5" />
+              </Button>
             </div>
 
             <div className="mt-12 flex items-center gap-8 border-t border-primary-foreground/10 pt-8">
