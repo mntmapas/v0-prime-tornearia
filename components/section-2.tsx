@@ -53,10 +53,10 @@ export function Section2() {
         <div className="flex flex-col justify-between min-h-full">
           <div>
             <span className="text-sm font-normal text-muted-foreground">
-              Nossos Serviços
+              ✨ MODELO DEMONSTRATIVO
             </span>
             <h2 className="text-[44px] sm:text-6xl lg:text-7xl leading-[0.9] text-foreground mt-2 tracking-tight font-display">
-              Projetos que definem precisão e qualidade.
+              Este é um <span className="text-primary">Modelo de Site</span> para Tornearias
             </h2>
 
             {/* subtle plus markers with divider */}
@@ -78,18 +78,16 @@ export function Section2() {
           <div className="w-full mt-10">
             <div>
               <p className="text-sm font-medium text-foreground tracking-tight">
-                Resultados impactantes na indústria
+                O que você recebe neste modelo:
               </p>
               <p className="mt-1 text-sm text-muted-foreground">
-                De peças simples a projetos complexos, nossos trabalhos
-                entregam consistentemente qualidade excepcional e precisão que
-                impulsiona o sucesso dos nossos clientes.
+                Template profissional para empresas de usinagem e tornearia. Design moderno, 100% responsivo, otimizado para SEO e com WhatsApp integrado. Totalmente personalizável com sua marca e serviços.
               </p>
               <a
-                href="#servicos"
+                href="#contato"
                 className="mt-4 w-full inline-flex items-center justify-center gap-2 h-10 px-4 rounded-full bg-accent text-accent-foreground text-sm font-normal hover:bg-accent/90 transition"
               >
-                Ver todos os serviços
+                Pronto para usar!
                 <span className="inline-flex h-2 w-2 rounded-full bg-primary" />
               </a>
             </div>
