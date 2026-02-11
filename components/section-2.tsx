@@ -1,5 +1,5 @@
 import Image from "next/image"
-import { Sparkles, Activity, Gauge, Cog, Plus } from "lucide-react"
+import { Sparkles, Activity, Gauge, Cog, Plus, Monitor, Smartphone, Globe, MessageCircle, Users, Zap } from "lucide-react"
 
 export function Section2() {
   const projects = [
@@ -76,20 +76,81 @@ export function Section2() {
           </div>
 
           <div className="w-full mt-10">
-            <div>
-              <p className="text-sm font-medium text-foreground tracking-tight">
-                O que você recebe neste modelo:
-              </p>
-              <p className="mt-1 text-sm text-muted-foreground">
-                Template profissional para empresas de usinagem e tornearia. Design moderno, 100% responsivo, otimizado para SEO e com WhatsApp integrado. Totalmente personalizável com sua marca e serviços.
-              </p>
-              <a
-                href="#contato"
-                className="mt-4 w-full inline-flex items-center justify-center gap-2 h-10 px-4 rounded-full bg-accent text-accent-foreground text-sm font-normal hover:bg-accent/90 transition"
-              >
-                Pronto para usar!
-                <span className="inline-flex h-2 w-2 rounded-full bg-primary" />
-              </a>
+            <h3 className="text-lg font-bold text-foreground mb-6">
+              O que você recebe neste modelo:
+            </h3>
+            <div className="space-y-4">
+              <div className="flex gap-3">
+                <div className="flex-shrink-0">
+                  <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center">
+                    <Monitor className="w-5 h-5 text-primary" />
+                  </div>
+                </div>
+                <div>
+                  <h4 className="font-bold text-base text-foreground">Design Moderno</h4>
+                  <p className="text-sm text-muted-foreground">Visual profissional e tecnológico que transmite confiança</p>
+                </div>
+              </div>
+              
+              <div className="flex gap-3">
+                <div className="flex-shrink-0">
+                  <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center">
+                    <Smartphone className="w-5 h-5 text-primary" />
+                  </div>
+                </div>
+                <div>
+                  <h4 className="font-bold text-base text-foreground">100% Responsivo</h4>
+                  <p className="text-sm text-muted-foreground">Funciona perfeitamente em celulares, tablets e computadores</p>
+                </div>
+              </div>
+              
+              <div className="flex gap-3">
+                <div className="flex-shrink-0">
+                  <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center">
+                    <Globe className="w-5 h-5 text-primary" />
+                  </div>
+                </div>
+                <div>
+                  <h4 className="font-bold text-base text-foreground">Otimizado para SEO</h4>
+                  <p className="text-sm text-muted-foreground">Preparado para aparecer nas primeiras posições do Google</p>
+                </div>
+              </div>
+              
+              <div className="flex gap-3">
+                <div className="flex-shrink-0">
+                  <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center">
+                    <MessageCircle className="w-5 h-5 text-primary" />
+                  </div>
+                </div>
+                <div>
+                  <h4 className="font-bold text-base text-foreground">WhatsApp Integrado</h4>
+                  <p className="text-sm text-muted-foreground">Botões e formulários que direcionam leads para seu WhatsApp</p>
+                </div>
+              </div>
+              
+              <div className="flex gap-3">
+                <div className="flex-shrink-0">
+                  <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center">
+                    <Users className="w-5 h-5 text-primary" />
+                  </div>
+                </div>
+                <div>
+                  <h4 className="font-bold text-base text-foreground">Foco em Conversão</h4>
+                  <p className="text-sm text-muted-foreground">Estrutura pensada para transformar visitantes em clientes</p>
+                </div>
+              </div>
+              
+              <div className="flex gap-3">
+                <div className="flex-shrink-0">
+                  <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center">
+                    <Zap className="w-5 h-5 text-primary" />
+                  </div>
+                </div>
+                <div>
+                  <h4 className="font-bold text-base text-foreground">Carregamento Rápido</h4>
+                  <p className="text-sm text-muted-foreground">Site otimizado para carregar em segundos</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
