@@ -4,6 +4,8 @@ import { Badge } from "@/components/ui/badge"
 import { Monitor, Smartphone, Globe, MessageCircle, Users, Zap } from "lucide-react"
 
 export function ModelSection() {
+  console.log("[v0] ModelSection component is rendering")
+  
   const benefits = [
     {
       icon: Monitor,
