@@ -9,9 +9,10 @@ export function HeroSection() {
         src="/images/hero-tornearia.jpg"
         alt="Maquina de tornearia CNC em operacao com faiscas de precisao"
         fill
+        sizes="100vw"
         className="object-cover"
         priority
-        quality={90}
+        quality={75}
       />
       <div className="absolute inset-0 bg-accent/80" />
 
