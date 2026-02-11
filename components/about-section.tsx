@@ -33,6 +33,7 @@ export function AboutSection() {
                 src="/images/about-tornearia.jpg"
                 alt="Profissional da Prime Tornearia trabalhando em equipamento de usinagem"
                 fill
+                sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover"
               />
             </div>

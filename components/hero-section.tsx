@@ -9,9 +9,9 @@ export function HeroSection() {
         src="/images/hero-tornearia.jpg"
         alt="Maquina de tornearia CNC em operacao com faiscas de precisao"
         fill
+        sizes="100vw"
         className="object-cover"
         priority
-        quality={90}
       />
       <div className="absolute inset-0 bg-accent/80" />
 
@@ -27,8 +27,8 @@ export function HeroSection() {
 
             <h1 className="font-display text-4xl font-bold leading-tight tracking-tight text-primary-foreground md:text-6xl lg:text-7xl">
               <span className="text-balance">
-                Precisao que transforma{" "}
-                <span className="text-primary">metal em solucao</span>
+                Precisão que transforma{" "}
+                <span className="text-primary">metal em solução</span>
               </span>
             </h1>
 
@@ -51,16 +51,14 @@ export function HeroSection() {
                   Fale Conosco pelo WhatsApp
                 </Button>
               </a>
-              <a href="#servicos">
-                <Button
-                  size="lg"
-                  variant="outline"
-                  className="gap-2 border-primary-foreground/20 text-primary-foreground hover:bg-primary-foreground/10 bg-transparent"
-                >
-                  Conheca Nossos Servicos
-                  <ArrowRight className="h-5 w-5" />
-                </Button>
-              </a>
+              <Button
+                size="lg"
+                variant="outline"
+                className="gap-2 border-primary-foreground/20 text-primary-foreground hover:bg-primary-foreground/10 bg-transparent"
+              >
+                <span><strong>44 99932-4635</strong></span>
+                <ArrowRight className="h-5 w-5" />
+              </Button>
             </div>
 
             <div className="mt-12 flex items-center gap-8 border-t border-primary-foreground/10 pt-8">

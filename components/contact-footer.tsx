@@ -1,4 +1,4 @@
-import { MapPin, Phone, Clock, Mail } from "lucide-react"
+import { MapPin, Phone, Clock } from "lucide-react"
 
 const contactInfo = [
   {
@@ -18,12 +18,6 @@ const contactInfo = [
     label: "Horario",
     value: "Seg a Sex: 8h - 18h",
     detail: "Sab: 8h - 12h",
-  },
-  {
-    icon: Mail,
-    label: "E-mail",
-    value: "contato@primetornearia.com.br",
-    detail: "Resposta em ate 24h",
   },
 ]
 
@@ -47,7 +41,7 @@ export function ContactFooter() {
             </p>
           </div>
 
-          <div className="mt-16 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-16 grid gap-6 md:grid-cols-3">
             {contactInfo.map((info) => (
               <div
                 key={info.label}
