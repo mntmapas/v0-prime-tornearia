@@ -3,18 +3,18 @@ import { Star } from "lucide-react"
 const testimonials = [
   {
     name: "Carlos Mendes",
-    role: "Gerente de Producao",
-    company: "Metalurgica Aurora",
+    role: "Gerente de Produção",
+    company: "Metalúrgica Aurora",
     content:
-      "A Prime Tornearia superou nossas expectativas em qualidade e prazo. As pecas chegaram com acabamento impecavel e dentro do cronograma. Parceria solida!",
+      "A Prime Tornearia superou nossas expectativas em qualidade e prazo. As peças chegaram com acabamento impecável e dentro do cronograma. Parceria sólida!",
     rating: 5,
   },
   {
     name: "Fernanda Lima",
-    role: "Engenheira Mecanica",
-    company: "Industria Paranaense",
+    role: "Engenheira Mecânica",
+    company: "Indústria Paranaense",
     content:
-      "Excelente atendimento tecnico. A equipe entendeu perfeitamente nosso desenho e entregou pecas com tolerancias perfeitas. Recomendo sem hesitar.",
+      "Excelente atendimento técnico. A equipe entendeu perfeitamente nosso desenho e entregou peças com tolerâncias perfeitas. Recomendo sem hesitar.",
     rating: 5,
   },
   {
@@ -22,7 +22,7 @@ const testimonials = [
     role: "Diretor Industrial",
     company: "Agro Equipamentos PR",
     content:
-      "Trabalhamos com a Prime ha mais de 3 anos. A consistencia na qualidade e a pontualidade nas entregas sao impressionantes. Nosso fornecedor numero um.",
+      "Trabalhamos com a Prime há mais de 3 anos. A consistência na qualidade e a pontualidade nas entregas são impressionantes. Nosso fornecedor número um.",
     rating: 5,
   },
 ]
@@ -41,7 +41,7 @@ export function TestimonialsSection() {
             </span>
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-accent-foreground/60">
-            A confianca dos nossos parceiros e o nosso maior reconhecimento.
+            A confiança dos nossos parceiros é o nosso maior reconhecimento.
           </p>
         </div>
 

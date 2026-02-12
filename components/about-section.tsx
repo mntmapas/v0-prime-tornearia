@@ -4,9 +4,9 @@ import { Target, Award, Clock } from "lucide-react"
 const values = [
   {
     icon: Target,
-    title: "Precisao",
+    title: "Precisão",
     description:
-      "Tolerancias rigorosas e acabamento impecavel em cada peca usinada.",
+      "Tolerâncias rigorosas e acabamento impecável em cada peça usinada.",
   },
   {
     icon: Award,
@@ -18,7 +18,7 @@ const values = [
     icon: Clock,
     title: "Pontualidade",
     description:
-      "Compromisso absoluto com prazos para manter sua producao ativa.",
+      "Compromisso absoluto com prazos para manter sua produção ativa.",
   },
 ]
 
@@ -51,22 +51,22 @@ export function AboutSection() {
             </span>
             <h2 className="mt-3 font-display text-3xl font-bold text-foreground md:text-4xl">
               <span className="text-balance">
-                Excelencia em usinagem desde o primeiro giro
+                Excelência em usinagem desde o primeiro giro
               </span>
             </h2>
             <p className="mt-6 leading-relaxed text-muted-foreground">
               A <strong className="text-foreground">Prime Tornearia</strong>{" "}
-              nasceu da paixao por transformar metal em solucoes de alta
-              precisao. Localizada em{" "}
-              <strong className="text-foreground">Maringa - PR</strong>,
-              atendemos industrias de diversos segmentos com servicos de
+              nasceu da paixão por transformar metal em soluções de alta
+              precisão. Localizada em{" "}
+              <strong className="text-foreground">Maringá - PR</strong>,
+              atendemos indústrias de diversos segmentos com serviços de
               tornearia convencional e CNC, fresagem e usinagem sob medida.
             </p>
             <p className="mt-4 leading-relaxed text-muted-foreground">
-              Nossa equipe altamente qualificada, combinada com maquinario
-              moderno, garante pecas com tolerancias rigorosas, acabamento
-              impecavel e entrega dentro do prazo. Somos parceiros da sua
-              producao.
+              Nossa equipe altamente qualificada, combinada com maquinário
+              moderno, garante peças com tolerâncias rigorosas, acabamento
+              impecável e entrega dentro do prazo. Somos parceiros da sua
+              produção.
             </p>
 
             <div className="mt-10 grid gap-6 sm:grid-cols-3">

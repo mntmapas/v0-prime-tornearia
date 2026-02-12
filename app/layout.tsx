@@ -15,9 +15,9 @@ const archivo = Archivo({
 })
 
 export const metadata: Metadata = {
-  title: "Prime Tornearia | Usinagem de Precisao em Maringa - PR",
+  title: "Prime Tornearia | Usinagem de Precisão em Maringá - PR",
   description:
-    "Servicos de tornearia, fresagem e usinagem CNC de alta precisao em Maringa - PR. Qualidade, agilidade e compromisso com prazos. Solicite seu orcamento!",
+    "Serviços de tornearia, fresagem e usinagem CNC de alta precisão em Maringá - PR. Qualidade, agilidade e compromisso com prazos. Solicite seu orçamento!",
 }
 
 export const viewport: Viewport = {
