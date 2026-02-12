@@ -131,7 +131,15 @@ export function ContactFooter() {
 
           <div className="mt-8 border-t border-accent-foreground/10 pt-8 text-center">
             <p className="text-sm text-orange-500">
-              Criado por WebStudio
+              Criado por{" "}
+              <a
+                href="https://webstudiomga.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline hover:opacity-80 transition-opacity"
+              >
+                WebStudio
+              </a>
             </p>
           </div>
         </div>
