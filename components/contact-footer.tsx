@@ -128,6 +128,12 @@ export function ContactFooter() {
               {"© 2025 Prime Tornearia. Todos os direitos reservados."}
             </p>
           </div>
+
+          <div className="mt-8 border-t border-accent-foreground/10 pt-8 text-center">
+            <p className="text-sm text-orange-500">
+              Criado por WebStudio
+            </p>
+          </div>
         </div>
       </footer>
     </>
