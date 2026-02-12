@@ -41,7 +41,7 @@ export function CTASection() {
 
         <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
           <a
-            href="https://wa.me/5544999324635?text=Olá! Gostaria de solicitar um orçamento."
+            href="https://wa.me/5544999324635?text=Olá! Gostaria de solicitar um orçamento de site."
             target="_blank"
             rel="noopener noreferrer"
           >
