@@ -79,15 +79,6 @@ export function HeroSection() {
                   Projetos entregues
                 </p>
               </div>
-              <div className="h-10 w-px bg-primary-foreground/10" />
-              <div>
-                <span className="font-display text-3xl font-bold text-primary">
-                  98%
-                </span>
-                <p className="text-sm text-primary-foreground/60">
-                  Clientes satisfeitos
-                </p>
-              </div>
             </div>
           </div>
         </div>
