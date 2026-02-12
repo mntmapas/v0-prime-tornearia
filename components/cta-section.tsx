@@ -34,14 +34,14 @@ export function CTASection() {
           </span>
         </h2>
         <p className="mx-auto mt-6 max-w-2xl text-lg text-primary-foreground/80">
-          Entre em contato agora e receba um orcamento personalizado para suas
-          pecas. Nossa equipe esta pronta para transformar suas ideias em
+          Entre em contato agora e receba um orçamento personalizado para suas
+          peças. Nossa equipe está pronta para transformar suas ideias em
           realidade.
         </p>
 
         <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
           <a
-            href="https://wa.me/5544999324635?text=Olá! Gostaria de solicitar um orçamento."
+            href="https://wa.me/5544999324635?text=Olá! Gostaria de solicitar um orçamento de site."
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -68,7 +68,7 @@ export function CTASection() {
         </div>
 
         <p className="mt-6 text-sm text-primary-foreground/60">
-          Resposta em menos de 24h. Orcamento sem compromisso.
+          Resposta em menos de 24h. Orçamento sem compromisso.
         </p>
       </div>
     </section>

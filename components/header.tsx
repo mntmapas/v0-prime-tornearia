@@ -5,9 +5,9 @@ import { Menu, X, Phone } from "lucide-react"
 import { Button } from "@/components/ui/button"
 
 const navLinks = [
-  { href: "#inicio", label: "Inicio" },
+  { href: "#inicio", label: "Início" },
   { href: "#sobre", label: "Sobre" },
-  { href: "#servicos", label: "Servicos" },
+  { href: "#servicos", label: "Serviços" },
   { href: "#diferenciais", label: "Diferenciais" },
   { href: "#depoimentos", label: "Depoimentos" },
   { href: "#faq", label: "FAQ" },
@@ -72,7 +72,7 @@ export function Header() {
             >
               <Button className="gap-2 bg-primary text-primary-foreground hover:bg-primary/90">
                 <Phone className="h-4 w-4" />
-                Solicitar Orcamento
+                Solicitar Orçamento
               </Button>
             </a>
           </div>
@@ -109,7 +109,7 @@ export function Header() {
             >
               <Button className="w-full gap-2 bg-primary text-primary-foreground hover:bg-primary/90">
                 <Phone className="h-4 w-4" />
-                Solicitar Orcamento
+                Solicitar Orçamento
               </Button>
             </a>
           </nav>

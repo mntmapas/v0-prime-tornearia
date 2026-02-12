@@ -3,9 +3,9 @@ import { MapPin, Phone, Clock } from "lucide-react"
 const contactInfo = [
   {
     icon: MapPin,
-    label: "Endereco",
-    value: "Maringa - PR",
-    detail: "Regiao Metropolitana",
+    label: "Endereço",
+    value: "Maringá - PR",
+    detail: "Região Metropolitana",
   },
   {
     icon: Phone,
@@ -15,7 +15,7 @@ const contactInfo = [
   },
   {
     icon: Clock,
-    label: "Horario",
+    label: "Horário",
     value: "Seg a Sex: 8h - 18h",
     detail: "Sab: 8h - 12h",
   },
@@ -72,7 +72,7 @@ export function ContactFooter() {
               allowFullScreen
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              title="Localizacao Prime Tornearia em Maringa PR"
+              title="Localização Prime Tornearia em Maringá PR"
             />
           </div>
         </div>
@@ -102,7 +102,7 @@ export function ContactFooter() {
                 href="#inicio"
                 className="text-sm text-accent-foreground/60 transition-colors hover:text-primary"
               >
-                Inicio
+                Início
               </a>
               <a
                 href="#sobre"
@@ -114,7 +114,7 @@ export function ContactFooter() {
                 href="#servicos"
                 className="text-sm text-accent-foreground/60 transition-colors hover:text-primary"
               >
-                Servicos
+                Serviços
               </a>
               <a
                 href="#contato"
@@ -126,6 +126,20 @@ export function ContactFooter() {
 
             <p className="text-sm text-accent-foreground/40">
               {"© 2025 Prime Tornearia. Todos os direitos reservados."}
+            </p>
+          </div>
+
+          <div className="mt-8 border-t border-accent-foreground/10 pt-8 text-center">
+            <p className="text-sm text-orange-500">
+              Criado por{" "}
+              <a
+                href="https://webstudiomga.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline hover:opacity-80 transition-opacity"
+              >
+                WebStudio
+              </a>
             </p>
           </div>
         </div>
