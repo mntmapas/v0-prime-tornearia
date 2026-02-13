@@ -45,7 +45,7 @@ export function ContactFooter() {
                   href="https://wa.me/5544999324635" 
                   target="_blank" 
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 bg-orange-500 hover:bg-orange-400 text-white px-6 py-3 rounded-xl text-sm font-medium transition-colors"
+                  className="inline-flex items-center justify-center gap-2 bg-gradient-to-r from-orange-500 to-orange-400 hover:from-orange-400 hover:to-orange-300 text-white px-6 py-3 rounded-xl text-sm font-medium transition-all duration-300 hover:scale-105 hover:shadow-lg"
                 >
                   Solicite um Orçamento
                   <ArrowRight className="h-4 w-4" strokeWidth={1.5} />
@@ -116,28 +116,28 @@ export function ContactFooter() {
                   <div className="flex gap-3">
                     <a 
                       href="#" 
-                      className="flex items-center justify-center h-10 w-10 rounded-full bg-white/10 ring-1 ring-white/20 text-white/80 hover:text-white hover:bg-white/20 transition-all"
+                      className="flex items-center justify-center h-10 w-10 rounded-full bg-white/10 ring-1 ring-white/20 text-white/80 hover:text-white hover:bg-gradient-to-br hover:from-orange-500 hover:to-orange-400 transition-all duration-300 hover:scale-110 hover:rotate-12"
                       aria-label="Instagram"
                     >
                       <Instagram className="h-4 w-4" strokeWidth={1.5} />
                     </a>
                     <a 
                       href="#" 
-                      className="flex items-center justify-center h-10 w-10 rounded-full bg-white/10 ring-1 ring-white/20 text-white/80 hover:text-white hover:bg-white/20 transition-all"
+                      className="flex items-center justify-center h-10 w-10 rounded-full bg-white/10 ring-1 ring-white/20 text-white/80 hover:text-white hover:bg-gradient-to-br hover:from-orange-500 hover:to-orange-400 transition-all duration-300 hover:scale-110 hover:rotate-12"
                       aria-label="Facebook"
                     >
                       <Facebook className="h-4 w-4" strokeWidth={1.5} />
                     </a>
                     <a 
                       href="#" 
-                      className="flex items-center justify-center h-10 w-10 rounded-full bg-white/10 ring-1 ring-white/20 text-white/80 hover:text-white hover:bg-white/20 transition-all"
+                      className="flex items-center justify-center h-10 w-10 rounded-full bg-white/10 ring-1 ring-white/20 text-white/80 hover:text-white hover:bg-gradient-to-br hover:from-orange-500 hover:to-orange-400 transition-all duration-300 hover:scale-110 hover:rotate-12"
                       aria-label="Twitter"
                     >
                       <Twitter className="h-4 w-4" strokeWidth={1.5} />
                     </a>
                     <a 
                       href="#" 
-                      className="flex items-center justify-center h-10 w-10 rounded-full bg-white/10 ring-1 ring-white/20 text-white/80 hover:text-white hover:bg-white/20 transition-all"
+                      className="flex items-center justify-center h-10 w-10 rounded-full bg-white/10 ring-1 ring-white/20 text-white/80 hover:text-white hover:bg-gradient-to-br hover:from-orange-500 hover:to-orange-400 transition-all duration-300 hover:scale-110 hover:rotate-12"
                       aria-label="LinkedIn"
                     >
                       <Linkedin className="h-4 w-4" strokeWidth={1.5} />

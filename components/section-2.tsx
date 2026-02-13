@@ -160,16 +160,16 @@ export function Section2() {
           {/* Left Column */}
           <div className="flex flex-col gap-4">
             {/* Project 1 */}
-            <article className="relative overflow-hidden aspect-[4/5] rounded-2xl border border-border group">
+            <article className="relative overflow-hidden aspect-[4/5] rounded-2xl border border-border group shadow-lg transition-all duration-500 hover:shadow-2xl hover:scale-[1.02]">
               <Image
                 src={projects[0].image}
                 alt={projects[0].title}
                 fill
                 sizes="(max-width: 1024px) 50vw, 25vw"
-                className="object-cover transition-transform group-hover:scale-105"
+                className="object-cover transition-transform duration-700 group-hover:scale-110"
               />
               <div className="absolute top-3 left-3">
-                <span className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-background/90 text-foreground border border-border">
+                <span className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-background/90 text-foreground border border-border backdrop-blur-sm transition-all duration-300 group-hover:scale-110 group-hover:rotate-12">
                   {(() => {
                     const Icon = projects[0].icon
                     return <Icon className="h-3.5 w-3.5" strokeWidth={1.5} />

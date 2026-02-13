@@ -47,21 +47,22 @@ export function DifferentialsSection() {
         </div>
 
         <div className="mt-16 grid gap-8 md:grid-cols-2">
-          {differentials.map((item) => (
+          {differentials.map((item, index) => (
             <div
               key={item.number}
-              className="flex gap-6 rounded-lg border border-border p-8 transition-all duration-300 hover:border-primary/30 hover:shadow-md"
+              className="flex gap-6 rounded-2xl border border-border bg-card p-8 transition-all duration-500 hover:border-primary/50 hover:shadow-2xl hover:scale-[1.02] hover:-translate-y-1 animate-fade-in"
+              style={{ animationDelay: `${index * 0.15}s` }}
             >
               <div className="flex-shrink-0">
-                <span className="font-display text-4xl font-bold text-primary/20">
+                <span className="font-display text-5xl font-bold bg-gradient-to-br from-primary/30 to-orange-400/30 bg-clip-text text-transparent">
                   {item.number}
                 </span>
               </div>
               <div>
-                <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10">
+                <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-primary/10 to-orange-400/10 transition-all duration-300 hover:scale-110 hover:rotate-3">
                   <item.icon className="h-5 w-5 text-primary" />
                 </div>
-                <h3 className="font-display text-xl font-semibold text-foreground">
+                <h3 className="font-display text-xl font-semibold text-foreground hover:text-primary transition-colors">
                   {item.title}
                 </h3>
                 <p className="mt-2 leading-relaxed text-muted-foreground">
