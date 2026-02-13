@@ -18,6 +18,30 @@ export const metadata: Metadata = {
   title: "Prime Tornearia | Usinagem de Precisão em Maringá - PR",
   description:
     "Serviços de tornearia, fresagem e usinagem CNC de alta precisão em Maringá - PR. Qualidade, agilidade e compromisso com prazos. Solicite seu orçamento!",
+  openGraph: {
+    title: "Prime Tornearia | Usinagem de Precisão em Maringá - PR",
+    description:
+      "Serviços de tornearia, fresagem e usinagem CNC de alta precisão em Maringá - PR. Qualidade, agilidade e compromisso com prazos. Solicite seu orçamento!",
+    type: "website",
+    url: "https://www.prime-tornearia.com.br",
+    siteName: "Prime Tornearia",
+    images: [
+      {
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Prime Tornearia - Usinagem de Precisão",
+        type: "image/jpeg",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Prime Tornearia | Usinagem de Precisão em Maringá - PR",
+    description:
+      "Serviços de tornearia, fresagem e usinagem CNC de alta precisão em Maringá - PR. Qualidade, agilidade e compromisso com prazos. Solicite seu orçamento!",
+    images: ["/og-image.jpg"],
+  },
 }
 
 export const viewport: Viewport = {
