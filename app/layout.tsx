@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     description:
       "Serviços de tornearia, fresagem e usinagem CNC de alta precisão em Maringá - PR. Qualidade, agilidade e compromisso com prazos. Solicite seu orçamento!",
     type: "website",
-    url: "https://www.prime-tornearia.com.br",
+    url: "https://siteparatornearia.vercel.app",
     siteName: "Prime Tornearia",
     images: [
       {
