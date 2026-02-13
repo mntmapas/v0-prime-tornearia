@@ -28,9 +28,9 @@ export function Header() {
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
         scrolled
-          ? "bg-accent/95 backdrop-blur-md shadow-lg"
+          ? "bg-accent/98 backdrop-blur-lg shadow-2xl"
           : "bg-transparent"
       }`}
     >
@@ -57,7 +57,7 @@ export function Header() {
               <a
                 key={link.href}
                 href={link.href}
-                className="rounded-md px-3 py-2 text-sm font-medium text-primary-foreground/80 transition-colors hover:text-primary"
+                className="rounded-lg px-4 py-2.5 text-sm font-medium text-primary-foreground/80 transition-all duration-300 hover:text-primary hover:bg-primary/10 hover:scale-105"
               >
                 {link.label}
               </a>
@@ -89,14 +89,15 @@ export function Header() {
       </div>
 
       {isOpen && (
-        <div className="bg-accent/95 backdrop-blur-md lg:hidden">
+        <div className="bg-accent/98 backdrop-blur-lg shadow-2xl lg:hidden animate-slide-up">
           <nav className="flex flex-col px-4 pb-6">
-            {navLinks.map((link) => (
+            {navLinks.map((link, index) => (
               <a
                 key={link.href}
                 href={link.href}
-                className="border-b border-accent-foreground/10 py-3 text-sm font-medium text-primary-foreground/80 transition-colors hover:text-primary"
+                className="border-b border-accent-foreground/10 py-4 text-sm font-medium text-primary-foreground/80 transition-all duration-300 hover:text-primary hover:pl-2"
                 onClick={() => setIsOpen(false)}
+                style={{ animationDelay: `${index * 0.05}s` }}
               >
                 {link.label}
               </a>

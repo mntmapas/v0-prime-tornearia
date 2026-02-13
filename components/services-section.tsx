@@ -59,15 +59,16 @@ export function ServicesSection() {
         </div>
 
         <div className="mt-16 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {services.map((service) => (
+          {services.map((service, index) => (
             <div
               key={service.title}
-              className="group rounded-lg border border-border bg-card p-8 transition-all duration-300 hover:border-primary/30 hover:shadow-lg"
+              className="group rounded-xl border border-border bg-card p-8 transition-all duration-500 hover:border-primary/50 hover:shadow-2xl hover:scale-105 hover:-translate-y-1 animate-fade-in"
+              style={{ animationDelay: `${index * 0.1}s` }}
             >
-              <div className="flex h-14 w-14 items-center justify-center rounded-lg bg-primary/10 transition-colors group-hover:bg-primary">
+              <div className="flex h-14 w-14 items-center justify-center rounded-xl bg-gradient-to-br from-primary/10 to-orange-400/10 transition-all duration-300 group-hover:bg-gradient-to-br group-hover:from-primary group-hover:to-orange-400 group-hover:scale-110 group-hover:rotate-3">
                 <service.icon className="h-7 w-7 text-primary transition-colors group-hover:text-primary-foreground" />
               </div>
-              <h3 className="mt-6 font-display text-xl font-semibold text-foreground">
+              <h3 className="mt-6 font-display text-xl font-semibold text-foreground group-hover:text-primary transition-colors">
                 {service.title}
               </h3>
               <p className="mt-3 leading-relaxed text-muted-foreground">

@@ -46,32 +46,33 @@ export function TestimonialsSection() {
         </div>
 
         <div className="mt-16 grid gap-8 md:grid-cols-3">
-          {testimonials.map((testimonial) => (
+          {testimonials.map((testimonial, index) => (
             <div
               key={testimonial.name}
-              className="rounded-lg border border-accent-foreground/10 bg-accent-foreground/5 p-8"
+              className="rounded-2xl border border-accent-foreground/10 bg-accent-foreground/5 p-8 transition-all duration-500 hover:border-primary/30 hover:shadow-2xl hover:scale-105 hover:-translate-y-2 backdrop-blur-sm animate-slide-up"
+              style={{ animationDelay: `${index * 0.1}s` }}
             >
               <div className="flex gap-1">
                 {Array.from({ length: testimonial.rating }).map((_, i) => (
                   <Star
                     key={`star-${testimonial.name}-${i}`}
-                    className="h-5 w-5 fill-primary text-primary"
+                    className="h-5 w-5 fill-primary text-primary transition-transform duration-300 hover:scale-125"
                   />
                 ))}
               </div>
-              <blockquote className="mt-4 leading-relaxed text-accent-foreground/80">
+              <blockquote className="mt-4 leading-relaxed text-accent-foreground/90">
                 {`"${testimonial.content}"`}
               </blockquote>
               <div className="mt-6 border-t border-accent-foreground/10 pt-6">
                 <div className="flex items-center gap-4">
-                  <div className="flex h-12 w-12 items-center justify-center rounded-full bg-primary text-lg font-bold text-primary-foreground">
+                  <div className="flex h-12 w-12 items-center justify-center rounded-full bg-gradient-to-br from-primary to-orange-400 text-lg font-bold text-primary-foreground shadow-lg transition-transform duration-300 hover:scale-110">
                     {testimonial.name.charAt(0)}
                   </div>
                   <div>
                     <p className="font-semibold text-accent-foreground">
                       {testimonial.name}
                     </p>
-                    <p className="text-sm text-accent-foreground/60">
+                    <p className="text-sm text-accent-foreground/70">
                       {testimonial.role} - {testimonial.company}
                     </p>
                   </div>

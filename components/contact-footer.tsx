@@ -1,149 +1,179 @@
-import { MapPin, Phone, Clock } from "lucide-react"
-
-const contactInfo = [
-  {
-    icon: MapPin,
-    label: "Endereço",
-    value: "Maringá - PR",
-    detail: "Região Metropolitana",
-  },
-  {
-    icon: Phone,
-    label: "Telefone / WhatsApp",
-    value: "(44) 99932-4635",
-    detail: "Ligue ou envie mensagem",
-  },
-  {
-    icon: Clock,
-    label: "Horário",
-    value: "Seg a Sex: 8h - 18h",
-    detail: "Sab: 8h - 12h",
-  },
-]
+import { MapPin, Mail, Phone, ArrowRight, Instagram, Facebook, Twitter, Linkedin } from "lucide-react"
 
 export function ContactFooter() {
   return (
-    <>
-      <section id="contato" className="bg-secondary py-24">
-        <div className="mx-auto max-w-7xl px-4 lg:px-8">
-          <div className="text-center">
-            <span className="text-sm font-semibold uppercase tracking-widest text-primary">
-              Contato
-            </span>
-            <h2 className="mt-3 font-display text-3xl font-bold text-foreground md:text-4xl">
-              <span className="text-balance">
-                Fale com a Prime Tornearia
-              </span>
-            </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-muted-foreground">
-              Estamos prontos para atender sua demanda. Entre em contato por um
-              dos canais abaixo.
-            </p>
-          </div>
-
-          <div className="mt-16 grid gap-6 md:grid-cols-3">
-            {contactInfo.map((info) => (
-              <div
-                key={info.label}
-                className="flex flex-col items-center rounded-lg border border-border bg-card p-8 text-center"
-              >
-                <div className="flex h-14 w-14 items-center justify-center rounded-full bg-primary/10">
-                  <info.icon className="h-6 w-6 text-primary" />
+    <section className="w-full bg-neutral-900">
+      <div className="relative w-full px-4 sm:px-6 lg:px-8">
+        <div className="relative overflow-hidden">
+          <div className="relative z-10 py-10 sm:py-12 md:py-16">
+            {/* Main Footer Content */}
+            <div className="max-w-7xl mx-auto">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
+              {/* Left Column - Brand & Contact */}
+              <div className="lg:col-span-7">
+                <div className="flex items-center gap-3 mb-6">
+                  <div className="h-12 w-12 rounded-full bg-white/10 ring-1 ring-white/20 flex items-center justify-center">
+                    <span className="text-xl font-bold text-white">P</span>
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-medium text-white tracking-tight">Prime Tornearia</h3>
+                    <p className="text-white/60 text-sm">Precisão e qualidade em usinagem</p>
+                  </div>
                 </div>
-                <h3 className="mt-4 font-display text-sm font-semibold uppercase tracking-wider text-muted-foreground">
-                  {info.label}
-                </h3>
-                <p className="mt-2 font-semibold text-foreground">
-                  {info.value}
-                </p>
-                <p className="mt-1 text-sm text-muted-foreground">
-                  {info.detail}
-                </p>
-              </div>
-            ))}
-          </div>
 
-          <div className="mt-12 overflow-hidden rounded-lg">
-            <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d58841.11514508073!2d-51.98857495!3d-23.42068755!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ecd0bde3be5bdb%3A0x3c8fdbdcad6e3fd0!2sMaring%C3%A1%20-%20PR!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr"
-              width="100%"
-              height="350"
-              style={{ border: 0 }}
-              allowFullScreen
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-              title="Localização Prime Tornearia em Maringá PR"
-            />
-          </div>
-        </div>
-      </section>
+                <div className="space-y-4 mb-8">
+                  <div className="flex items-center gap-3">
+                    <MapPin className="h-4 w-4 text-white/60" strokeWidth={1.5} />
+                    <span className="text-white/80 text-sm">Maringá, PR • Região Metropolitana</span>
+                  </div>
+                  <div className="flex items-center gap-3">
+                    <Mail className="h-4 w-4 text-white/60" strokeWidth={1.5} />
+                    <a href="mailto:contato@primetornearia.com.br" className="text-white/80 hover:text-white transition-colors text-sm">
+                      contato@primetornearia.com.br
+                    </a>
+                  </div>
+                  <div className="flex items-center gap-3">
+                    <Phone className="h-4 w-4 text-white/60" strokeWidth={1.5} />
+                    <a href="tel:+5544999324635" className="text-white/80 hover:text-white transition-colors text-sm">
+                      (44) 99932-4635
+                    </a>
+                  </div>
+                </div>
 
-      <footer className="bg-accent py-12">
-        <div className="mx-auto max-w-7xl px-4 lg:px-8">
-          <div className="flex flex-col items-center justify-between gap-8 md:flex-row">
-            <div className="flex items-center gap-3">
-              <div className="flex h-10 w-10 items-center justify-center rounded-md bg-primary">
-                <span className="font-display text-lg font-bold text-primary-foreground">
-                  P
-                </span>
+                {/* CTA Button */}
+                <a 
+                  href="https://wa.me/5544999324635" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2 bg-gradient-to-r from-orange-500 to-orange-400 hover:from-orange-400 hover:to-orange-300 text-white px-6 py-3 rounded-xl text-sm font-medium transition-all duration-300 hover:scale-105 hover:shadow-lg"
+                >
+                  Solicite um Orçamento
+                  <ArrowRight className="h-4 w-4" strokeWidth={1.5} />
+                </a>
               </div>
-              <div>
-                <span className="font-display text-xl font-bold text-accent-foreground">
-                  Prime
-                </span>
-                <span className="block text-xs uppercase tracking-widest text-accent-foreground/60">
-                  Tornearia
-                </span>
+
+              {/* Right Column - Links & Social */}
+              <div className="lg:col-span-5">
+                <div className="grid grid-cols-2 gap-8">
+                  {/* Services Links */}
+                  <div>
+                    <h4 className="text-white font-medium mb-4">Serviços</h4>
+                    <ul className="space-y-2">
+                      <li>
+                        <a href="#servicos" className="text-white/60 hover:text-white transition-colors text-sm">
+                          Tornearia CNC
+                        </a>
+                      </li>
+                      <li>
+                        <a href="#servicos" className="text-white/60 hover:text-white transition-colors text-sm">
+                          Usinagem
+                        </a>
+                      </li>
+                      <li>
+                        <a href="#servicos" className="text-white/60 hover:text-white transition-colors text-sm">
+                          Fresamento
+                        </a>
+                      </li>
+                      <li>
+                        <a href="#servicos" className="text-white/60 hover:text-white transition-colors text-sm">
+                          Projetos Sob Medida
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+
+                  {/* Quick Links */}
+                  <div>
+                    <h4 className="text-white font-medium mb-4">Links Rápidos</h4>
+                    <ul className="space-y-2">
+                      <li>
+                        <a href="#inicio" className="text-white/60 hover:text-white transition-colors text-sm">
+                          Início
+                        </a>
+                      </li>
+                      <li>
+                        <a href="#sobre" className="text-white/60 hover:text-white transition-colors text-sm">
+                          Sobre Nós
+                        </a>
+                      </li>
+                      <li>
+                        <a href="#diferenciais" className="text-white/60 hover:text-white transition-colors text-sm">
+                          Diferenciais
+                        </a>
+                      </li>
+                      <li>
+                        <a href="#contato" className="text-white/60 hover:text-white transition-colors text-sm">
+                          Contato
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+
+                {/* Social Media */}
+                <div className="mt-8">
+                  <h4 className="text-white font-medium mb-4">Redes Sociais</h4>
+                  <div className="flex gap-3">
+                    <a 
+                      href="#" 
+                      className="flex items-center justify-center h-10 w-10 rounded-full bg-white/10 ring-1 ring-white/20 text-white/80 hover:text-white hover:bg-gradient-to-br hover:from-orange-500 hover:to-orange-400 transition-all duration-300 hover:scale-110 hover:rotate-12"
+                      aria-label="Instagram"
+                    >
+                      <Instagram className="h-4 w-4" strokeWidth={1.5} />
+                    </a>
+                    <a 
+                      href="#" 
+                      className="flex items-center justify-center h-10 w-10 rounded-full bg-white/10 ring-1 ring-white/20 text-white/80 hover:text-white hover:bg-gradient-to-br hover:from-orange-500 hover:to-orange-400 transition-all duration-300 hover:scale-110 hover:rotate-12"
+                      aria-label="Facebook"
+                    >
+                      <Facebook className="h-4 w-4" strokeWidth={1.5} />
+                    </a>
+                    <a 
+                      href="#" 
+                      className="flex items-center justify-center h-10 w-10 rounded-full bg-white/10 ring-1 ring-white/20 text-white/80 hover:text-white hover:bg-gradient-to-br hover:from-orange-500 hover:to-orange-400 transition-all duration-300 hover:scale-110 hover:rotate-12"
+                      aria-label="Twitter"
+                    >
+                      <Twitter className="h-4 w-4" strokeWidth={1.5} />
+                    </a>
+                    <a 
+                      href="#" 
+                      className="flex items-center justify-center h-10 w-10 rounded-full bg-white/10 ring-1 ring-white/20 text-white/80 hover:text-white hover:bg-gradient-to-br hover:from-orange-500 hover:to-orange-400 transition-all duration-300 hover:scale-110 hover:rotate-12"
+                      aria-label="LinkedIn"
+                    >
+                      <Linkedin className="h-4 w-4" strokeWidth={1.5} />
+                    </a>
+                  </div>
+                </div>
               </div>
             </div>
 
-            <nav className="flex flex-wrap justify-center gap-6">
-              <a
-                href="#inicio"
-                className="text-sm text-accent-foreground/60 transition-colors hover:text-primary"
-              >
-                Início
-              </a>
-              <a
-                href="#sobre"
-                className="text-sm text-accent-foreground/60 transition-colors hover:text-primary"
-              >
-                Sobre
-              </a>
-              <a
-                href="#servicos"
-                className="text-sm text-accent-foreground/60 transition-colors hover:text-primary"
-              >
-                Serviços
-              </a>
-              <a
-                href="#contato"
-                className="text-sm text-accent-foreground/60 transition-colors hover:text-primary"
-              >
-                Contato
-              </a>
-            </nav>
+            </div>
 
-            <p className="text-sm text-accent-foreground/40">
-              {"© 2025 Prime Tornearia. Todos os direitos reservados."}
-            </p>
-          </div>
-
-          <div className="mt-8 border-t border-accent-foreground/10 pt-8 text-center">
-            <p className="text-sm text-orange-500">
-              Criado por{" "}
-              <a
-                href="https://webstudiomga.vercel.app/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="underline hover:opacity-80 transition-opacity"
-              >
-                WebStudio
-              </a>
-            </p>
+            {/* Bottom Bar */}
+            <div className="border-t border-white/10 mt-10 pt-6 max-w-7xl mx-auto">
+              <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
+                <p className="text-white/50 text-xs">© 2025 Prime Tornearia. Todos os direitos reservados.</p>
+                <div className="flex flex-col sm:flex-row items-center gap-6 text-xs">
+                  <a href="#" className="text-white/50 hover:text-white/80 transition-colors">
+                    Política de Privacidade
+                  </a>
+                  <a href="#" className="text-white/50 hover:text-white/80 transition-colors">
+                    Termos de Serviço
+                  </a>
+                  <a 
+                    href="https://webstudiomga.vercel.app/" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="text-orange-500 hover:text-orange-400 transition-colors"
+                  >
+                    WebStudio
+                  </a>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
-      </footer>
-    </>
+      </div>
+    </section>
   )
 }
