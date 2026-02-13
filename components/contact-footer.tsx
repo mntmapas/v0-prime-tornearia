@@ -2,11 +2,12 @@ import { MapPin, Mail, Phone, ArrowRight, Instagram, Facebook, Twitter, Linkedin
 
 export function ContactFooter() {
   return (
-    <section className="mt-20">
-      <div className="relative w-full max-w-4xl mr-auto ml-auto px-4">
-        <div className="relative overflow-hidden bg-neutral-900 rounded-3xl">
-          <div className="relative z-10 sm:p-8 md:p-10 pt-6 pr-6 pb-6 pl-6">
+    <section className="mt-20 w-full bg-neutral-900">
+      <div className="relative w-full px-4 sm:px-6 lg:px-8">
+        <div className="relative overflow-hidden">
+          <div className="relative z-10 py-10 sm:py-12 md:py-16">
             {/* Main Footer Content */}
+            <div className="max-w-7xl mx-auto">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
               {/* Left Column - Brand & Contact */}
               <div className="lg:col-span-7">
@@ -146,11 +147,14 @@ export function ContactFooter() {
               </div>
             </div>
 
+            </div>
+            </div>
+
             {/* Bottom Bar */}
-            <div className="border-t border-white/10 mt-10 pt-6">
+            <div className="border-t border-white/10 mt-10 pt-6 max-w-7xl mx-auto">
               <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
                 <p className="text-white/50 text-xs">© 2025 Prime Tornearia. Todos os direitos reservados.</p>
-                <div className="flex items-center gap-6 text-xs">
+                <div className="flex flex-col sm:flex-row items-center gap-6 text-xs">
                   <a href="#" className="text-white/50 hover:text-white/80 transition-colors">
                     Política de Privacidade
                   </a>
