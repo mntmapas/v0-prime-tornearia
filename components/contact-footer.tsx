@@ -148,7 +148,6 @@ export function ContactFooter() {
             </div>
 
             </div>
-            </div>
 
             {/* Bottom Bar */}
             <div className="border-t border-white/10 mt-10 pt-6 max-w-7xl mx-auto">
