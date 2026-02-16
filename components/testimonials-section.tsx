@@ -1,4 +1,5 @@
 import { Star } from "lucide-react"
+import Image from "next/image"
 
 const testimonials = [
   {
@@ -8,6 +9,7 @@ const testimonials = [
     content:
       "A Prime Tornearia superou nossas expectativas em qualidade e prazo. As peças chegaram com acabamento impecável e dentro do cronograma. Parceria sólida!",
     rating: 5,
+    image: "/images/carlos-mendes.jpg",
   },
   {
     name: "Fernanda Lima",
@@ -16,6 +18,7 @@ const testimonials = [
     content:
       "Excelente atendimento técnico. A equipe entendeu perfeitamente nosso desenho e entregou peças com tolerâncias perfeitas. Recomendo sem hesitar.",
     rating: 5,
+    image: "/images/fernanda-lima.jpg",
   },
   {
     name: "Roberto Alves",
@@ -24,6 +27,7 @@ const testimonials = [
     content:
       "Trabalhamos com a Prime há mais de 3 anos. A consistência na qualidade e a pontualidade nas entregas são impressionantes. Nosso fornecedor número um.",
     rating: 5,
+    image: "/images/roberto-alves.jpg",
   },
 ]
 
@@ -65,9 +69,13 @@ export function TestimonialsSection() {
               </blockquote>
               <div className="mt-6 border-t border-accent-foreground/10 pt-6">
                 <div className="flex items-center gap-4">
-                  <div className="flex h-12 w-12 items-center justify-center rounded-full bg-gradient-to-br from-primary to-orange-400 text-lg font-bold text-primary-foreground shadow-lg transition-transform duration-300 hover:scale-110">
-                    {testimonial.name.charAt(0)}
-                  </div>
+                  <Image
+                    src={testimonial.image}
+                    alt={testimonial.name}
+                    width={48}
+                    height={48}
+                    className="h-12 w-12 rounded-full object-cover shadow-lg transition-transform duration-300 hover:scale-110"
+                  />
                   <div>
                     <p className="font-semibold text-accent-foreground">
                       {testimonial.name}
